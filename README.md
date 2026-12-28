@@ -18,7 +18,7 @@ This project analyzes retail sales data from 2003–2005 using SQL for data clea
 - sales_data_sample.csv`
 - PROJECT_SALES_DATA.ipynb`
 - PROJECT-SUPERSTORE.sql`
-- Tableau workbook (exported as PDF/packaged workbook if included)
+- Tableau workbook
 
  Usage
 1. Clean and prepare the data with supplied SQL scripts.
