@@ -26,8 +26,6 @@ This project analyzes retail sales data from 2003–2005 using SQL for data clea
 3. Open Tableau file for interactive dashboards.
 
  Author
-Data analysis and visualization by [Your Name].
+Data analysis and visualization by Mohamed imran peerji.
 
----
 
-For questions or feedback, contact via GitHub Issues.
